@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAI SANSKAR DAS | Elite Security Analyst</title>
+    <meta name="description"
+        content="Advanced Cybersecurity Portfolio. Penetration Testing, Red Teaming, and Network Defense.">
+
+    <!-- Modern Tech Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Ionicons for clean icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <!-- Three.js for 3D Earth -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+</head>
+
+<body>
+    <!-- 3D Particle Network Background -->
+    <canvas id="neural-network"></canvas>
+
+    <!-- Floating Navigation Bar -->
+    <nav class="glass-nav">
+        <div class="nav-logo">SSD<span class="dot">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-status">
+            <span class="status-dot"></span> System Online
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h2 class="hero-subtitle">CYBERSECURITY ANALYST</h2>
+                <h1 class="hero-title glitch-text" data-text="SAI SANSKAR DAS">SAI SANSKAR DAS</h1>
+                <p class="hero-desc">Securing the digital frontier through advanced penetration testing and strategic
+                    red teaming operations.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">View Operations</a>
+                    <a href="#contact" class="btn btn-secondary">Secure Comms</a>
+                </div>
+            </div>
+            <!-- 3D Earth Container -->
+            <div id="earth-container"></div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>SCROLL</span>
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- Statistics HUD -->
+    <div class="stats-hud">
+        <div class="stat-item">
+            <span class="stat-val">40+</span>
+            <span class="stat-label">Vulnerabilities Patched</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-val">03</span>
+            <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-val">100%</span>
+            <span class="stat-label">Mission Success</span>
+        </div>
+    </div>
+
+    <!-- Expertise Section -->
+    <section id="expertise">
+        <div class="section-header">
+            <h2 class="sec-title">Operational <span class="highlight">Expertise</span></h2>
+        </div>
+        <div class="grid-container">
+            <div class="card glass-card tilt-card">
+                <div class="card-icon"><ion-icon name="bug-outline"></ion-icon></div>
+                <h3>Penetration Testing</h3>
+                <p>Advanced exploitation of web and network vulnerabilities using industry-standard frameworks.</p>
+            </div>
+            <div class="card glass-card tilt-card">
+                <div class="card-icon"><ion-icon name="lock-closed-outline"></ion-icon></div>
+                <h3>Network Defense</h3>
+                <p>Implementation of robust firewalls, IDS/IPS systems, and secure network architectures.</p>
+            </div>
+            <div class="card glass-card tilt-card">
+                <div class="card-icon"><ion-icon name="code-slash-outline"></ion-icon></div>
+                <h3>Secure Auditing</h3>
+                <p>Comprehensive code reviews and compliance auditing (ISO 27001, GDPR).</p>
+            </div>
+            <div class="card glass-card tilt-card">
+                <div class="card-icon"><ion-icon name="analytics-outline"></ion-icon></div>
+                <h3>Threat Intelligence</h3>
+                <p>Real-time monitoring and analysis of emerging cyber threats and zero-day exploits.</p>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="section-header">
+            <h2 class="sec-title">Operational <span class="highlight">Log</span></h2>
+        </div>
+        <div class="project-list">
+            <!-- Project 1 -->
+            <div class="project-row">
+                <div class="project-status">--</div>
+                <div class="project-info">
+                    <h3>[REDACTED] // Confidential Op</h3>
+                    <p>Details of this operation are classified. Internal tool development for automated
+                        reconnaissance.</p>
+                    <div class="tags">
+                        <span>Python</span><span>Bash</span><span>Encryption</span>
+                    </div>
+                </div>
+                <div class="project-link">
+                    <span class="btn-link"><ion-icon name="lock-closed-outline"></ion-icon></span>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="project-row">
+                <div class="project-status">--</div>
+                <div class="project-info">
+                    <h3>Project_Stealth // In Development</h3>
+                    <p>Upcoming comprehensive security framework. Currently in stealth mode.</p>
+                    <div class="tags">
+                        <span>Stealth</span><span>Network</span><span>Defense</span>
+                    </div>
+                </div>
+                <div class="project-link">
+                    <span class="btn-link"><ion-icon name="time-outline"></ion-icon></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Tools Section -->
+    <section id="skills">
+        <div class="section-header">
+            <h2 class="sec-title">Technical <span class="highlight">Arsenal</span></h2>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-item">
+                <ion-icon name="logo-python"></ion-icon>
+                <span>Python</span>
+            </div>
+            <div class="skill-item">
+                <ion-icon name="logo-tux"></ion-icon>
+                <span>Linux / Kali</span>
+            </div>
+            <div class="skill-item">
+                <ion-icon name="terminal-outline"></ion-icon>
+                <span>Bash Scripting</span>
+            </div>
+            <div class="skill-item">
+                <ion-icon name="globe-outline"></ion-icon>
+                <span>Network Analysis</span>
+            </div>
+            <div class="skill-item">
+                <ion-icon name="code-slash-outline"></ion-icon>
+                <span>Web Security</span>
+            </div>
+            <div class="skill-item">
+                <ion-icon name="bug-outline"></ion-icon>
+                <span>Metasploit</span>
+            </div>
+            <div class="skill-item">
+                <ion-icon name="wifi-outline"></ion-icon>
+                <span>Wireshark</span>
+            </div>
+            <div class="skill-item">
+                <ion-icon name="logo-javascript"></ion-icon>
+                <span>JavaScript</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications & Timeline (Combined) -->
+    <section id="about">
+        <div class="bio-container">
+            <div class="bio-card glass-card">
+                <div class="bio-image">
+                    <!-- User Profile Photo -->
+                    <img src="img/profile_v2.jpg" alt="SAI SANSKAR DAS" id="user-profile-img">
+                </div>
+                <div class="bio-content">
+                    <h3 class="bio-title">System Identity: <span class="highlight">SSD</span></h3>
+                    <p>
+                        I am a cybersecurity enthusiast with a focused interest in ethical hacking and digital defense.
+                        My expertise lies in identifying vulnerabilities, analyzing system weaknesses, and helping
+                        strengthen security infrastructures against real-world cyber threats.
+                    </p>
+                    <p>
+                        I work with a strong understanding of network security, web application security, and
+                        penetration testing methodologies, always approaching security from both an attacker’s and
+                        defender’s perspective. I am passionate about continuous learning in the ever-evolving
+                        cybersecurity landscape and committed to responsible disclosure and ethical practices.
+                    </p>
+                    <p>
+                        My goal is to build safer digital environments by combining technical skill, analytical
+                        thinking, and a security-first mindset.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="split-layout">
+            <div class="about-text">
+                <h2 class="sec-title">Career <span class="highlight">Log</span></h2>
+                <div class="timeline-modern">
+                    <div class="timeline-entry">
+                        <span class="date">2026 - Present</span>
+                        <h4>Security Analyst</h4>
+                        <p>Specializing in vulnerability assessment.</p>
+                    </div>
+                    <div class="timeline-entry">
+                        <span class="date">2024 - 2026</span>
+                        <h4>Security Enthusiast</h4>
+                        <p>Self-taught penetration testing & CTFs.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="certs-visual">
+                <h3 class="subsection-header">Certifications</h3>
+                <div class="cert-list">
+                    <div class="cert-item">
+                        <ion-icon name="ribbon-outline"></ion-icon>
+                        <div>
+                            <h4>CompTIA Sec+</h4>
+                            <small>Security+</small>
+                        </div>
+                    </div>
+                    <div class="cert-item">
+                        <ion-icon name="shield-half-outline"></ion-icon>
+                        <div>
+                            <h4>CEH (Pursuing)</h4>
+                            <small>Practical Exam Pending</small>
+                        </div>
+                    </div>
+                    <!-- Add more certs here as needed -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="contact-glass">
+            <h2>Initialize Secure Handshake</h2>
+            <p>Available for freelance contracts and security consultations.</p>
+            <a href="mailto:contact@sanskar.sec" class="btn btn-primary">Establish Connection</a>
+
+            <div class="social-links">
+                <a href="https://linkedin.com/in/yourprofile" target="_blank" title="LinkedIn"><ion-icon
+                        name="logo-linkedin"></ion-icon></a>
+                <a href="https://instagram.com/yourprofile" target="_blank" title="Instagram"><ion-icon
+                        name="logo-instagram"></ion-icon></a>
+                <a href="https://wa.me/1234567890" target="_blank" title="WhatsApp"><ion-icon
+                        name="logo-whatsapp"></ion-icon></a>
+                <a href="#" target="_blank" title="GitHub"><ion-icon name="logo-github"></ion-icon></a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="modern-footer">
+        <p>SSD.SEC &copy; 2026. ALL RIGHTS RESERVED - ENCRYPTED CONNECTION.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
